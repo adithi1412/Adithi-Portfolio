@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- ============================================================
+       ADITHI VENKATAKRISHNAN — PERSONAL PORTFOLIO
+       File 1 of 3: index.html
+       Connects to: style.css (design) and script.js (interactivity)
+       ============================================================ -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- ================= SEO ================= -->
+<title>Adithi Venkatakrishnan — Full-Stack Developer, Data Analyst &amp; AI Engineer</title>
+<meta content="Portfolio of Adithi Venkatakrishnan — MS in Information Technology and Management at UT Dallas. Full-stack development, data analytics, business intelligence, and AI/ML." name="description"/>
+<meta content="Adithi Venkatakrishnan, Full-Stack Developer, Data Analyst, BI Developer, AI Engineer, UT Dallas, Portfolio, React, Python, SQL, Power BI" name="keywords"/>
+<meta content="Adithi Venkatakrishnan" name="author"/>
+<!-- Open Graph (link previews on LinkedIn, etc.) -->
+<meta content="website" property="og:type"/>
+<meta content="Adithi Venkatakrishnan — Portfolio" property="og:title"/>
+<meta content="I transform data, technology, and ideas into practical digital solutions." property="og:description"/>
+<meta content="assets/profile.jpg" property="og:image"/>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='0.9em' font-size='90'&gt;✦&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
+<!-- ================= FONTS & ICONS ================= -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<!-- ================= MAIN STYLESHEET ================= -->
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Page loader — hidden by script.js once the site is ready -->
+<div aria-hidden="true" id="loader">
+<div class="loader-inner">
+<span class="loader-logo">Adithi Venkatakrishnan</span>
+<div class="loader-bar"><span class="loader-bar-fill"></span></div>
+</div>
+</div>
+<!-- Soft decorative background: gradient wash + floating 3D shapes -->
+<div aria-hidden="true" class="bg-gradient"></div>
+<canvas aria-hidden="true" class="flow-bg" id="flow-bg"></canvas>
+<div aria-hidden="true" class="tech-symbol-layer">
+  <img alt="" class="tech-symbol tech-symbol-1" src="assets/background/tech-symbols/network.png"/>
+  <img alt="" class="tech-symbol tech-symbol-2" src="assets/background/tech-symbols/ai-chip.png"/>
+  <img alt="" class="tech-symbol tech-symbol-3" src="assets/background/tech-symbols/neural-nodes.png"/>
+  <img alt="" class="tech-symbol tech-symbol-4" src="assets/background/tech-symbols/processor.png"/>
+  <img alt="" class="tech-symbol tech-symbol-5" src="assets/background/tech-symbols/fingerprint.png"/>
+  <img alt="" class="tech-symbol tech-symbol-6" src="assets/background/tech-symbols/ai-brain.png"/>
+  <img alt="" class="tech-symbol tech-symbol-7" src="assets/background/tech-symbols/brain-circuit.png"/>
+  <img alt="" class="tech-symbol tech-symbol-8" src="assets/background/tech-symbols/robot.png"/>
+  <img alt="" class="tech-symbol tech-symbol-9" src="assets/background/tech-symbols/flowchart.png"/>
+  <img alt="" class="tech-symbol tech-symbol-10" src="assets/background/tech-symbols/server.png"/>
+</div>
+<div aria-hidden="true" class="robot-cursor" id="robot-cursor">
+  <svg aria-hidden="true" viewBox="0 0 64 64">
+    <path class="robot-antenna" d="M32 13V8m0 0 4-3m-4 3-4-3"/>
+    <rect class="robot-head" x="15" y="14" width="34" height="28" rx="9"/>
+    <circle class="robot-eye" cx="26" cy="27" r="3"/>
+    <circle class="robot-eye" cx="38" cy="27" r="3"/>
+    <path class="robot-mouth" d="M25 35h14"/>
+    <path class="robot-ear" d="M15 23h-4v11h4m34-11h4v11h-4"/>
+    <path class="robot-neck" d="M27 42v5h10v-5"/>
+    <path class="robot-body" d="M20 48h24l4 11H16l4-11Z"/>
+    <circle class="robot-spark" cx="51" cy="13" r="2"/>
+  </svg>
+</div>
+
+<!-- Skip link for keyboard users -->
+<a class="skip-link" href="#home">Skip to main content</a>
+<!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+<header class="nav" id="nav">
+<nav aria-label="Primary navigation" class="nav-inner">
+<a aria-label="Adithi Venkatakrishnan — home" class="nav-logo" href="#home">Adithi Venkatakrishnan</a>
+<ul class="nav-links" id="nav-links">
+<li><a class="nav-link is-active" href="#home">Home</a></li>
+<li><a class="nav-link" href="#about">About</a></li>
+<li><a class="nav-link" href="#experience">Experience</a></li>
+<li><a class="nav-link" href="#education">Education</a></li>
+<li><a class="nav-link" href="#skills">Skills</a></li>
+<li><a class="nav-link" href="#projects">Projects</a></li>
+<li><a class="nav-link" href="#certifications">Certifications</a></li>
+<li><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+<div class="nav-actions">
+<button aria-label="Toggle dark and light theme" aria-pressed="false" class="theme-toggle" id="theme-toggle">
+<i aria-hidden="true" class="fa-solid fa-moon theme-icon-dark"></i>
+<i aria-hidden="true" class="fa-solid fa-sun theme-icon-light"></i>
+</button>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Open menu" class="hamburger" id="hamburger">
+<span></span><span></span><span></span>
+</button>
+</div>
+</nav>
+</header>
+<main id="main">
+<!-- ============================================================
+         HERO — intro text + professional photo
+         ============================================================ -->
+<section class="hero section" id="home">
+<div class="container hero-inner">
+<div class="hero-text">
+<div class="status-badge reveal">
+<span aria-hidden="true" class="status-dot"></span>
+            Open to internships and technology opportunities
+          </div>
+<p class="hero-greeting reveal">Hello, I’m</p>
+<h1 class="hero-name reveal" id="hero-name">Adithi Venkatakrishnan</h1>
+<p class="hero-tagline reveal">
+            I transform <span class="grad-text">data</span>, <span class="grad-text">technology</span>,
+            and <span class="grad-text">ideas</span> into practical digital solutions.
+          </p>
+<!-- Rotating role: script.js types each role into #rotating-role -->
+<p aria-live="polite" class="hero-role reveal"><span class="role-prefix">My next chapter could be in</span><span class="rotating-role role-morph" id="rotating-role">AI Engineering</span></p>
+<div class="hero-buttons reveal">
+<a class="btn btn-primary" href="#projects">
+<i aria-hidden="true" class="fa-solid fa-compass"></i> Explore My Work
+            </a>
+<a class="btn btn-ghost" href="assets/resume/Adithi_Venkatakrishnan_Resume.pdf" rel="noopener" target="_blank">
+<i aria-hidden="true" class="fa-solid fa-download"></i> Open Resume
+            </a>
+<a class="btn btn-ghost" href="#contact">
+<i aria-hidden="true" class="fa-solid fa-paper-plane"></i> Let’s Connect
+            </a>
+</div>
+</div>
+<!-- Professional photo -->
+<div aria-hidden="false" class="hero-photo reveal">
+<div class="hero-photo-frame">
+<img alt="Portrait of Adithi Venkatakrishnan" class="hero-photo-img" onerror="this.parentElement.classList.add('photo-fallback');" src="assets/profile.jpg"/>
+</div>
+<span aria-hidden="true" class="hero-photo-ring"></span>
+</div>
+</div>
+</section>
+<!-- ============================================================
+         ABOUT
+         ============================================================ -->
+<section class="section" id="about">
+<div class="container">
+<p class="section-eyebrow reveal">01 · About</p>
+<h2 class="section-title reveal">About <span class="grad-text">Me</span></h2>
+<div class="about-grid">
+<article class="card about-card reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-user"></i> Introduction</h3>
+<p>
+              I am pursuing a Master of Science in Information Technology and Management at
+              The University of Texas at Dallas, supported by the Dean’s Excellence Scholarship.
+              I currently work as a Full Stack Development Intern at Athena Infonomics, where I
+              build lead-tracking applications, AI-assisted automation, and analytics dashboards.
+            </p>
+<p>
+              My interests span full-stack development, data analytics, business intelligence,
+              and AI/ML. I enjoy turning complex datasets and business requirements into
+              meaningful dashboards, intelligent applications, and practical digital solutions.
+            </p>
+</article>
+<article class="card about-card reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-circle-info"></i> Quick Facts</h3>
+<ul class="fact-list">
+<li><i aria-hidden="true" class="fa-solid fa-location-dot"></i><span><strong>Location:</strong> Dallas, Texas</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-briefcase"></i><span><strong>Current role:</strong> Full Stack Development Intern, Athena Infonomics</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i><span><strong>Degree:</strong> MS in Information Technology &amp; Management, UT Dallas</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-lightbulb"></i><span><strong>Interests:</strong> Full-Stack · Data Analytics · BI · AI/ML</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-people-group"></i><span><strong>Involvement:</strong> ITM Student Leadership Council · The Product Base Club</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-bullseye"></i><span><strong>Career goal:</strong> Build data-driven products that solve real problems</span></li>
+</ul>
+</article>
+<!-- Animated counters; data-target is read by script.js -->
+<div class="stats-row reveal">
+<article class="card stat-card">
+<span class="stat-number" data-target="3">0</span>
+<span class="stat-label">Professional Roles</span>
+</article>
+<article class="card stat-card">
+<span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
+<span class="stat-label">Major Projects</span>
+</article>
+<article class="card stat-card">
+<span class="stat-number" data-target="2">0</span>
+<span class="stat-label">Publications</span>
+</article>
+<article class="card stat-card">
+<span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+<span class="stat-label">Certifications</span>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================
+         EXPERIENCE
+         ============================================================ -->
+<section class="section" id="experience">
+<div class="container">
+<p class="section-eyebrow reveal">02 · Experience</p>
+<h2 class="section-title reveal">Professional <span class="grad-text">Experience</span></h2>
+<div class="experience-list">
+<!-- Athena Infonomics -->
+<article class="card experience-card reveal">
+<div class="experience-head">
+<div aria-hidden="true" class="experience-icon"><i class="fa-solid fa-layer-group"></i></div>
+<div>
+<h3>Full Stack Development Intern</h3>
+<p class="experience-company">Athena Infonomics · Rockville, Maryland</p>
+</div>
+<span class="experience-date">May 2026 – Present</span>
+</div>
+<ul class="experience-milestones">
+<li>Developed a full-stack lead-tracking web application using React, Vite, Flask, and Supabase, with SQL schema design across Events, Contacts, Leads, and Follow-ups — replacing manual workflows with structured data capture.</li>
+<li>Integrated OCR and the Claude LLM API to automate business card parsing and convert voice notes into structured meeting records.</li>
+<li>Built interactive analytics dashboards for hot/warm/cold lead segmentation, pipeline KPI tracking, and follow-up monitoring.</li>
+<li>Collaborated with stakeholders using Agile practices and Git/GitHub, translating business requirements into digital workflows across multiple sprint cycles.</li>
+</ul>
+<ul aria-label="Technologies used" class="badge-row">
+<li class="tech-badge">React</li><li class="tech-badge">Vite</li><li class="tech-badge">Flask</li>
+<li class="tech-badge">Supabase</li><li class="tech-badge">SQL</li><li class="tech-badge">Claude LLM API</li>
+<li class="tech-badge">OCR</li><li class="tech-badge">Agile</li><li class="tech-badge">Git/GitHub</li>
+</ul>
+</article>
+<!-- UT Dallas Library -->
+<article class="card experience-card reveal">
+<div class="experience-head">
+<div aria-hidden="true" class="experience-icon"><i class="fa-solid fa-book-open"></i></div>
+<div>
+<h3>Student Assistant</h3>
+<p class="experience-company">Eugene McDermott Library, UT Dallas · Richardson, Texas</p>
+</div>
+<span class="experience-date">Feb 2026 – Present</span>
+</div>
+<ul class="experience-milestones">
+<li>Assist 100+ daily patrons at service desks, resolving technical issues including printing, scanning, and account troubleshooting.</li>
+<li>Manage circulation operations — check-in/check-out processing, policy enforcement, and study environment oversight — ensuring accurate daily records and smooth library operations.</li>
+</ul>
+<ul aria-label="Skills used" class="badge-row">
+<li class="tech-badge">Customer Service</li><li class="tech-badge">Technical Support</li><li class="tech-badge">Operations</li>
+</ul>
+</article>
+<!-- Chennai Healthcare Engineers -->
+<article class="card experience-card reveal">
+<div class="experience-head">
+<div aria-hidden="true" class="experience-icon"><i class="fa-solid fa-chart-line"></i></div>
+<div>
+<h3>Data Analyst Intern</h3>
+<p class="experience-company">Chennai Healthcare Engineers · Chennai, India</p>
+</div>
+<span class="experience-date">Jan 2025 – Jun 2025</span>
+</div>
+<ul class="experience-milestones">
+<li>Built and maintained 15+ ETL pipelines using Python and SQL to ingest, validate, and transform healthcare data into analytics-ready datasets.</li>
+<li>Designed data models supporting 20+ operational KPIs for executive dashboards; improved data integrity by 25% through systematic validation testing.</li>
+<li>Increased reporting efficiency by 30% by optimizing SQL workflows and automating recurring data tasks with cross-functional teams.</li>
+</ul>
+<ul aria-label="Technologies used" class="badge-row">
+<li class="tech-badge">Python</li><li class="tech-badge">SQL</li><li class="tech-badge">ETL</li>
+<li class="tech-badge">Data Modeling</li><li class="tech-badge">KPI Reporting</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<!-- ============================================================
+         EDUCATION
+         ============================================================ -->
+<section class="section" id="education">
+<div class="container">
+<p class="section-eyebrow reveal">03 · Education</p>
+<h2 class="section-title reveal">My <span class="grad-text">Education</span></h2>
+<div class="education-grid">
+<article class="card education-card reveal">
+<div class="education-logo education-logo-utd">
+<img alt="The University of Texas at Dallas logo" onerror="this.style.display='none';" src="assets/logos/utd-custom.png"/>
+</div>
+<div class="education-body">
+<span class="education-date">Expected May 2027</span>
+<h3>Master of Science, Information Technology and Management</h3>
+<p class="education-school">The University of Texas at Dallas · Dallas, TX</p>
+<span class="pill pill-gold"><i aria-hidden="true" class="fa-solid fa-award"></i> Dean’s Excellence Scholarship</span>
+</div>
+</article>
+<article class="card education-card reveal">
+<div class="education-logo education-logo-srm">
+<img alt="SRM Institute of Science and Technology logo" onerror="this.style.display='none';" src="assets/logos/srm-custom.png"/>
+</div>
+<div class="education-body">
+<span class="education-date">Sep 2021 – May 2025</span>
+<h3>Bachelor of Technology, Computer Science Engineering</h3>
+<p class="education-school">SRM Institute of Science &amp; Technology · Chennai, India</p>
+<span class="pill"><i aria-hidden="true" class="fa-solid fa-microchip"></i> Specialization: AI &amp; ML</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ============================================================
+         SKILLS
+         ============================================================ -->
+<section class="section" id="skills">
+<div class="container">
+<p class="section-eyebrow reveal">04 · Skills</p>
+<h2 class="section-title reveal">Technical <span class="grad-text">Skills</span></h2>
+<div class="skills-grid">
+<article class="card skill-group reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-code"></i> Programming &amp; Databases</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/python.svg"/> Python</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-database chip-fa"></i> SQL</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/r.svg"/> R</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/cplusplus.svg"/> C++</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/postgresql.svg"/> PostgreSQL</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/mysql.svg"/> MySQL</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/sqlite.svg"/> SQLite</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/supabase.svg"/> Supabase</li>
+</ul>
+</article>
+<article class="card skill-group reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-laptop-code"></i> Web &amp; App Development</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/html5.svg"/> HTML</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/css3.svg"/> CSS</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/javascript.svg"/> JavaScript</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/react.svg"/> React</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/vite.svg"/> Vite</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/flask.svg"/> Flask</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/restapi.svg"/> REST APIs</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/react.svg"/> React Native</li>
+</ul>
+</article>
+<article class="card skill-group reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-chart-pie"></i> Data Analytics &amp; BI</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/powerbi.svg"/> Power BI</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/tableau.svg"/> Tableau</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/excel.svg"/> Excel</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/pandas.svg"/> Pandas</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/numpy.svg"/> NumPy</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/plotly.svg"/> Plotly</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-arrows-turn-to-dots chip-fa"></i> ETL</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-diagram-project chip-fa"></i> Data Modeling</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-gauge-high chip-fa"></i> KPI Reporting</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-chart-column chip-fa"></i> Dashboards</li>
+</ul>
+</article>
+<article class="card skill-group reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-brain"></i> AI &amp; Machine Learning</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/tensorflow.svg"/> TensorFlow</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/pytorch.svg"/> PyTorch</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/opencv.svg"/> OpenCV</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles chip-fa"></i> LLM API Integration</li>
+</ul>
+</article>
+<article class="card skill-group reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-cloud"></i> Cloud &amp; DevOps</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/aws.svg"/> AWS</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/azure.svg"/> Azure</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/git.svg"/> Git</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/github.svg"/> GitHub</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/vscode.svg"/> VS Code</li>
+</ul>
+</article>
+<article class="card skill-group reveal">
+<h3 class="card-heading"><img alt="" class="m365-heading-logo" loading="lazy" src="assets/icons/microsoft365.svg"/> Microsoft 365 &amp; Collaboration</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/word.svg"/> Word</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/excel.svg"/> Excel</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/powerpoint.svg"/> PowerPoint</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/outlook.svg"/> Outlook</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/teams.svg"/> Teams</li>
+</ul>
+</article>
+<article class="card skill-group reveal">
+<h3 class="card-heading"><i aria-hidden="true" class="fa-solid fa-users-gear"></i> Core Competencies</h3>
+<ul class="skill-chips">
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-arrows-rotate chip-fa"></i> Agile</li>
+<li class="skill-chip"><img alt="" class="chip-icon" loading="lazy" onerror="this.remove()" src="assets/icons/jira.svg"/> Jira</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-comments chip-fa"></i> Stakeholder Communication</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-clipboard-check chip-fa"></i> Data Validation</li>
+<li class="skill-chip"><i aria-hidden="true" class="fa-solid fa-people-arrows chip-fa"></i> Cross-functional Collaboration</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<!-- ============================================================
+         PROJECTS — horizontal carousel with arrows + swipe
+         Each card stores its long description in data-* attributes,
+         which script.js reads to populate the modal.
+         ============================================================ -->
+<section class="section" id="projects">
+<div class="container">
+<p class="section-eyebrow reveal">05 · Projects</p>
+<h2 class="section-title reveal">Featured <span class="grad-text">Projects</span></h2>
+<div class="carousel reveal">
+<button aria-label="Previous projects" class="carousel-arrow carousel-prev" id="carousel-prev">
+<i aria-hidden="true" class="fa-solid fa-chevron-left"></i>
+</button>
+<div aria-label="Project carousel — scroll or use arrow keys" class="carousel-track" id="carousel-track" tabindex="0">
+<!-- Project 1 -->
+<!-- Project 2 -->
+<!-- Project 3 -->
+<!-- Project 4 -->
+<!-- Project 5 -->
+<!-- Project 6 -->
+<!-- Project 7 -->
+<!-- Project 8 -->
+<article class="card project-card" data-details="A YOLOv11 + Grad-CAM++ object detection system for ADAS applications that achieved 92% defect identification accuracy, with a multi-camera fusion pipeline for real-time road safety analysis. I led a 4-member cross-functional team across model development and system integration; findings were published at an IEEE Conference (IEEE Xplore, 2025)." data-tech="Python, YOLOv11, Grad-CAM++, Computer Vision, Deep Learning" data-title="Next-Gen Road Safety System">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-car-on project-icon"></i></div>
+<span class="project-category">AI/ML · Research · IEEE 2025</span>
+<h3 class="project-title">Next-Gen Road Safety System</h3>
+<p class="project-desc">YOLOv11 + Grad-CAM++ detection for ADAS with 92% accuracy; published on IEEE Xplore.</p>
+<ul class="badge-row"><li class="tech-badge">YOLOv11</li><li class="tech-badge">Grad-CAM++</li><li class="tech-badge">Python</li><li class="tech-badge">Deep Learning</li></ul>
+<div class="project-links">
+<a aria-label="Next-Gen Road Safety System on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article><article class="card project-card" data-details="A healthcare analytics project using hospital encounter data to identify patterns related to patient readmission. Data was modeled in PostgreSQL, analyzed with SQL and Python (Pandas), and communicated through dashboards that highlight which patient groups are at highest risk of returning." data-tech="PostgreSQL, SQL, Power BI, Python, Pandas" data-title="Healthcare Readmission Analytics">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-heart-pulse project-icon"></i></div>
+<span class="project-category">Data Analytics</span>
+<h3 class="project-title">Healthcare Readmission Analytics</h3>
+<p class="project-desc">Hospital encounter analysis surfacing the patterns behind patient readmission.</p>
+<ul class="badge-row"><li class="tech-badge">PostgreSQL</li><li class="tech-badge">SQL</li><li class="tech-badge">Power BI</li><li class="tech-badge">Pandas</li></ul>
+<div class="project-links">
+<a aria-label="Healthcare Readmission Analytics on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article><article class="card project-card" data-details="A public-health platform combining air-quality APIs, IoT sensor data, weather information, health data, and AI-generated health advisories. The system unifies live environmental feeds into a single view and uses AI to translate raw readings into plain-language guidance." data-tech="Node.js, PostgreSQL, JavaScript, APIs, IoT, AI" data-title="Air Pollution &amp; Public Health Monitoring">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-wind project-icon"></i></div>
+<span class="project-category">AI · Full-Stack</span>
+<h3 class="project-title">Air Pollution &amp; Public Health Monitoring</h3>
+<p class="project-desc">Live environmental platform pairing IoT and API data with AI health advisories.</p>
+<ul class="badge-row"><li class="tech-badge">Node.js</li><li class="tech-badge">PostgreSQL</li><li class="tech-badge">IoT</li><li class="tech-badge">AI</li></ul>
+<div class="project-links">
+<a aria-label="Air Pollution Monitoring on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article><article class="card project-card" data-details="A web-based eligibility checker that helps users identify suitable government schemes based on personal and household information. A guided form collects details and instantly matches them against scheme criteria — no lookup tables or paperwork required." data-tech="HTML, CSS, JavaScript" data-title="Government Scheme Eligibility Checker">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-landmark project-icon"></i></div>
+<span class="project-category">Web Development</span>
+<h3 class="project-title">Government Scheme Eligibility Checker</h3>
+<p class="project-desc">Instantly matches users to government schemes from their household details.</p>
+<ul class="badge-row"><li class="tech-badge">HTML</li><li class="tech-badge">CSS</li><li class="tech-badge">JavaScript</li></ul>
+<div class="project-links">
+<a aria-label="Scheme Eligibility Checker on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article><article class="card project-card" data-details="A machine-learning system designed to detect fake accounts across major platforms using behavioral and account-level features. A Random Forest classifier trained with Scikit-learn powers a Streamlit interface where account features can be tested interactively." data-tech="Python, Random Forest, Scikit-learn, Streamlit" data-title="Fake Social Media Account Detection">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-user-secret project-icon"></i></div>
+<span class="project-category">Machine Learning</span>
+<h3 class="project-title">Fake Social Media Account Detection</h3>
+<p class="project-desc">ML system detecting fake accounts from behavioral features via a Streamlit app.</p>
+<ul class="badge-row"><li class="tech-badge">Python</li><li class="tech-badge">Random Forest</li><li class="tech-badge">Streamlit</li></ul>
+<div class="project-links">
+<a aria-label="Fake Account Detection on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article><article class="card project-card" data-details="A natural language processing project that analyzes Amazon product reviews and classifies customer sentiment. Review text is cleaned and vectorized with Pandas-based pipelines, then classified into positive, neutral, and negative sentiment with machine-learning models." data-tech="Python, NLP, Machine Learning, Pandas" data-title="Amazon Sentiment Analysis">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-comments project-icon"></i></div>
+<span class="project-category">ML · NLP</span>
+<h3 class="project-title">Amazon Sentiment Analysis</h3>
+<p class="project-desc">NLP pipeline classifying customer sentiment from Amazon product reviews.</p>
+<ul class="badge-row"><li class="tech-badge">Python</li><li class="tech-badge">NLP</li><li class="tech-badge">Pandas</li></ul>
+<div class="project-links">
+<a aria-label="Amazon Sentiment Analysis on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article><article class="card project-card" data-details="End-to-end Python data pipelines that ingest, preprocess, and structure large-scale social media datasets for trend analysis, anomaly detection, and downstream analytics. The project produced analyst-ready outputs consumable by non-technical stakeholders, and the research was published in the Science of Studies &amp; Science of Science Journal (2025)." data-tech="Python, Data Pipelines, Anomaly Detection, Analytics" data-title="Enhancing Social Media Integrity">
+<div class="project-media"><i aria-hidden="true" class="fa-solid fa-shield-heart project-icon"></i></div>
+<span class="project-category">Data Engineering · Published 2025</span>
+<h3 class="project-title">Enhancing Social Media Integrity</h3>
+<p class="project-desc">Large-scale social media data pipelines for trend and anomaly analytics; published research.</p>
+<ul class="badge-row"><li class="tech-badge">Python</li><li class="tech-badge">Data Pipelines</li><li class="tech-badge">Anomaly Detection</li></ul>
+<div class="project-links">
+<a aria-label="Enhancing Social Media Integrity on GitHub" class="icon-btn" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+<button class="icon-btn view-details">View Details</button>
+</div>
+</article></div>
+<button aria-label="Next projects" class="carousel-arrow carousel-next" id="carousel-next">
+<i aria-hidden="true" class="fa-solid fa-chevron-right"></i>
+</button>
+</div>
+<div aria-label="Project pages" class="carousel-dots" id="carousel-dots" role="tablist"></div>
+</div>
+</section>
+<!-- ============================================================
+         CERTIFICATIONS — real credentials with View Certificate links
+         ============================================================ -->
+<section class="section" id="certifications">
+<div class="container">
+<p class="section-eyebrow reveal">06 · Certifications</p>
+<h2 class="section-title reveal">Certifications <span class="grad-text">&amp; Badges</span></h2>
+<div class="cert-grid">
+<article class="card cert-card reveal">
+<div class="cert-thumb">
+<img alt="UT Dallas Pathway to Professionalism badge" loading="lazy" onerror="this.parentElement.classList.add('thumb-fallback');" src="assets/certificates/utd-pathway-to-professionalism.png"/>
+</div>
+<h3>Pathway to Professionalism</h3>
+<p class="cert-org">University Career Center · UT Dallas</p>
+<p class="cert-meta"><i aria-hidden="true" class="fa-regular fa-calendar"></i> Issued May 23, 2026</p>
+<div class="cert-actions">
+<a class="icon-btn" href="assets/certificates/utd-pathway-to-professionalism.png" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-certificate"></i> View Badge</a>
+</div>
+</article><article class="card cert-card reveal">
+<div class="cert-thumb">
+<img alt="Generative AI: Prompt Engineering Basics certificate preview" loading="lazy" onerror="this.parentElement.classList.add('thumb-fallback');" src="assets/certificates/thumb-ibm-prompt-engineering-basics.jpg"/>
+</div>
+<h3>Generative AI: Prompt Engineering Basics</h3>
+<p class="cert-org">IBM · Coursera</p>
+<p class="cert-meta"><i aria-hidden="true" class="fa-regular fa-calendar"></i> Issued Apr 21, 2026</p>
+<p class="cert-meta cert-id"><i aria-hidden="true" class="fa-solid fa-fingerprint"></i> Credential ID: 48R9XSZKQWZA</p>
+<div class="cert-actions">
+<a class="icon-btn" href="assets/certificates/ibm-prompt-engineering-basics.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-certificate"></i> View Certificate</a>
+<a class="icon-btn icon-btn-quiet" href="https://coursera.org/verify/48R9XSZKQWZA" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i> Verify</a>
+</div>
+</article><article class="card cert-card reveal">
+<div class="cert-thumb">
+<img alt="Turning Data into Strategies certificate preview" loading="lazy" onerror="this.parentElement.classList.add('thumb-fallback');" src="assets/certificates/thumb-linkedin-turning-data-into-strategies.jpg"/>
+</div>
+<h3>Turning Data into Strategies</h3>
+<p class="cert-org">LinkedIn Learning · PMI Registered Education Provider</p>
+<p class="cert-meta"><i aria-hidden="true" class="fa-regular fa-calendar"></i> Issued Dec 12, 2025</p>
+<p class="cert-meta cert-id" title="d1b85b66dcce1bbe82b8c6c2f9a878b73e6de89955308ca8ff6a6b9b4d187784"><i aria-hidden="true" class="fa-solid fa-fingerprint"></i> Credential ID: d1b85b66…4d187784</p>
+<div class="cert-actions">
+<a class="icon-btn" href="assets/certificates/linkedin-turning-data-into-strategies.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-certificate"></i> View Certificate</a>
+</div>
+</article><article class="card cert-card reveal">
+<div class="cert-thumb">
+<img alt="Accenture Data Analytics and Visualization certificate preview" loading="lazy" onerror="this.parentElement.classList.add('thumb-fallback');" src="assets/certificates/thumb-accenture-data-analytics-simulation.jpg"/>
+</div>
+<h3>Data Analytics &amp; Visualization Job Simulation</h3>
+<p class="cert-org">Accenture North America · Forage</p>
+<p class="cert-meta"><i aria-hidden="true" class="fa-regular fa-calendar"></i> Issued Jan 26, 2024</p>
+<p class="cert-meta cert-id"><i aria-hidden="true" class="fa-solid fa-fingerprint"></i> Credential ID: 64ycv9K8PAkc9dvCW</p>
+<div class="cert-actions">
+<a class="icon-btn" href="assets/certificates/accenture-data-analytics-simulation.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-certificate"></i> View Certificate</a>
+</div>
+</article><article class="card cert-card reveal">
+<div class="cert-thumb">
+<img alt="Google Data Analytics Certificate badge" loading="lazy" onerror="this.parentElement.classList.add('thumb-fallback');" src="assets/certificates/google-data-analytics-badge.png"/>
+</div>
+<h3>Google Data Analytics Professional Certificate</h3>
+<p class="cert-org">Google · Coursera</p>
+<p class="cert-meta"><i aria-hidden="true" class="fa-regular fa-calendar"></i> Issued Jan 26, 2023</p>
+<p class="cert-meta cert-id"><i aria-hidden="true" class="fa-solid fa-fingerprint"></i> Credential ID: 24K3M97A4A2R</p>
+<div class="cert-actions">
+<a class="icon-btn" href="assets/certificates/google-data-analytics.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-certificate"></i> View Certificate</a>
+<a class="icon-btn icon-btn-quiet" href="https://www.credly.com/go/tCqnc9tV" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i> Verify</a>
+</div>
+</article><article class="card cert-card reveal">
+<div class="cert-thumb thumb-fallback">
+<i aria-hidden="true" class="fa-brands fa-aws cert-fallback-icon"></i>
+</div>
+<h3>AWS Cloud Practitioner</h3>
+<p class="cert-org">Amazon Web Services</p>
+<p class="cert-meta"><i aria-hidden="true" class="fa-solid fa-cloud"></i> Cloud fundamentals certification</p>
+</article></div>
+</div>
+</section>
+<!-- ============================================================
+         CONTACT
+         ============================================================ -->
+<section class="section" id="contact">
+<div class="container">
+<p class="section-eyebrow reveal">07 · Contact</p>
+<h2 class="section-title reveal">Let’s build something <span class="grad-text">meaningful.</span></h2>
+<div class="contact-grid">
+<div class="contact-info reveal">
+<p class="contact-lede">
+              Whether it's an internship, a project, or just an interesting idea worth
+              exploring — my inbox is open.
+            </p>
+<ul class="contact-list">
+<li><a class="contact-link" href="mailto:adithiv1411@gmail.com"><i aria-hidden="true" class="fa-solid fa-envelope"></i> adithiv1411@gmail.com</a></li>
+<li><a class="contact-link" href="https://www.linkedin.com/in/adithiv/" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin"></i> linkedin.com/in/adithiv</a></li>
+<li><a class="contact-link" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a></li>
+<li><span class="contact-link"><i aria-hidden="true" class="fa-solid fa-location-dot"></i> Dallas, Texas</span></li>
+</ul>
+<a class="btn btn-ghost contact-resume-btn" href="assets/resume/Adithi_Venkatakrishnan_Resume.pdf" rel="noopener" target="_blank">
+<i aria-hidden="true" class="fa-solid fa-download"></i> Open Resume
+            </a>
+</div>
+<!-- Sends via Formspree (see script.js — set FORMSPREE_ENDPOINT).
+               Until an endpoint is set, submissions open a pre-filled email
+               to adithiv1411@gmail.com so the form always works. -->
+<form class="card contact-form reveal" id="contact-form" novalidate="">
+<div class="form-row">
+<div class="form-field">
+<label for="name">Name</label>
+<input autocomplete="name" id="name" name="name" placeholder="Your name" required="" type="text"/>
+<span aria-live="polite" class="form-error"></span>
+</div>
+<div class="form-field">
+<label for="email">Email</label>
+<input autocomplete="email" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+<span aria-live="polite" class="form-error"></span>
+</div>
+</div>
+<div class="form-field">
+<label for="subject">Subject</label>
+<input id="subject" name="subject" placeholder="What's this about?" required="" type="text"/>
+<span aria-live="polite" class="form-error"></span>
+</div>
+<div class="form-field">
+<label for="message">Message</label>
+<textarea id="message" name="message" placeholder="Tell me about your idea…" required="" rows="5"></textarea>
+<span aria-live="polite" class="form-error"></span>
+</div>
+<button class="btn btn-primary form-submit" type="submit">
+<i aria-hidden="true" class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+<p class="form-success" hidden="" role="status"><i aria-hidden="true" class="fa-solid fa-circle-check"></i> Your email app is ready with the message. Please review and send it.</p>
+<p class="form-fail" hidden="" role="status"><i aria-hidden="true" class="fa-solid fa-circle-exclamation"></i> Message could not be prepared. Please email me directly at adithiv1411@gmail.com.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- ============================================================
+       FOOTER
+       ============================================================ -->
+<footer class="footer">
+<div class="container footer-inner">
+<p class="footer-name">Adithi Venkatakrishnan</p>
+<ul aria-label="Social links" class="footer-socials">
+<li><a aria-label="GitHub" href="YOUR_GITHUB_LINK" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a></li>
+<li><a aria-label="LinkedIn" href="https://www.linkedin.com/in/adithiv/" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin"></i></a></li>
+<li><a aria-label="Email" href="mailto:adithiv1411@gmail.com"><i aria-hidden="true" class="fa-solid fa-envelope"></i></a></li>
+</ul>
+<p class="footer-copy">© 2026 Adithi Venkatakrishnan. All rights reserved.</p>
+</div>
+</footer>
+<!-- Back-to-top button (revealed on scroll by script.js) -->
+<button aria-label="Back to top" class="back-to-top" id="back-to-top">
+<i aria-hidden="true" class="fa-solid fa-arrow-up"></i>
+</button>
+<!-- Project details modal — filled in and opened by script.js -->
+<div aria-labelledby="modal-title" aria-modal="true" class="modal" hidden="" id="project-modal" role="dialog">
+<div class="modal-backdrop" data-close-modal=""></div>
+<div class="card modal-box">
+<button aria-label="Close project details" class="modal-close" data-close-modal="">
+<i aria-hidden="true" class="fa-solid fa-xmark"></i>
+</button>
+<h3 class="modal-title" id="modal-title"></h3>
+<p class="modal-details" id="modal-details"></p>
+<ul aria-label="Technologies used" class="badge-row" id="modal-tech"></ul>
+</div>
+</div>
+<script defer="" src="script.js"></script>
+</body>
+</html>

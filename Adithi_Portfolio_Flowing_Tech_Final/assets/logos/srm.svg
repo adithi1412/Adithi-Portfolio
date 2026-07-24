@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <path d="M48 4 L88 18 V52 C88 74 70 88 48 93 C26 88 8 74 8 52 V18 Z" fill="#00447C"/>
+  <path d="M48 12 L80 23 V52 C80 69 66 80 48 85 C30 80 16 69 16 52 V23 Z" fill="none" stroke="#F5B325" stroke-width="3"/>
+  <text x="48" y="57" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">SRM</text>
+</svg>

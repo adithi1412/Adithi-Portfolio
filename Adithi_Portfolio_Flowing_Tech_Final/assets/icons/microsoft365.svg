@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Microsoft 365">
+  <defs>
+    <linearGradient id="a" x1="8" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6b00"/><stop offset=".45" stop-color="#f13000"/><stop offset="1" stop-color="#b4009e"/>
+    </linearGradient>
+    <linearGradient id="b" x1="14" y1="50" x2="54" y2="14" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7f00ff"/><stop offset="1" stop-color="#ff3b30"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M18 8 48 18v28L18 56 8 48V16z"/>
+  <path fill="#fff" fill-opacity=".92" d="M23 19.5 42 24v16l-19 4.5-6-4.5V24z"/>
+  <path fill="url(#b)" d="M27 25.5 39 28v8l-12 2.5-4-2.5v-8z"/>
+</svg>

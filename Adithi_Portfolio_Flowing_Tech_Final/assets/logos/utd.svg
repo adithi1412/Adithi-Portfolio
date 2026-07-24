@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <circle cx="48" cy="48" r="45" fill="#E87500"/>
+  <circle cx="48" cy="48" r="45" fill="none" stroke="#154734" stroke-width="5"/>
+  <rect x="6" y="34" width="84" height="28" rx="8" fill="#154734"/>
+  <text x="48" y="56" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">UTD</text>
+</svg>
